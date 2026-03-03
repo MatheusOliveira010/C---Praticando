@@ -1,0 +1,14 @@
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\bin\Debug\net10.0\ConvertendoDistancia.exe
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\bin\Debug\net10.0\ConvertendoDistancia.deps.json
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\bin\Debug\net10.0\ConvertendoDistancia.runtimeconfig.json
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\bin\Debug\net10.0\ConvertendoDistancia.dll
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\bin\Debug\net10.0\ConvertendoDistancia.pdb
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.AssemblyInfo.cs
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.dll
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\refint\ConvertendoDistancia.dll
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.pdb
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ConvertendoDistancia.genruntimeconfig.cache
+C:\Users\olive\Desktop\Praticando C#\ConvertendoDistancia\ConvertendoDistancia\obj\Debug\net10.0\ref\ConvertendoDistancia.dll

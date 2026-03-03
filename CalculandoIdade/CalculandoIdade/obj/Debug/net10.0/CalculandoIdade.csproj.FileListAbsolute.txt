@@ -1,0 +1,14 @@
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\bin\Debug\net10.0\CalculandoIdade.exe
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\bin\Debug\net10.0\CalculandoIdade.deps.json
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\bin\Debug\net10.0\CalculandoIdade.runtimeconfig.json
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\bin\Debug\net10.0\CalculandoIdade.dll
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\bin\Debug\net10.0\CalculandoIdade.pdb
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.AssemblyInfo.cs
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.dll
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\refint\CalculandoIdade.dll
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.pdb
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\CalculandoIdade.genruntimeconfig.cache
+C:\Users\olive\Desktop\Praticando C#\CalculandoIdade\CalculandoIdade\obj\Debug\net10.0\ref\CalculandoIdade.dll
